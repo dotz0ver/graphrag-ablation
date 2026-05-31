@@ -1,0 +1,41 @@
+# LanceDB binary index files (rebuild with build_vector_index.py)
+.lancedb/
+**/.lancedb/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables — never commit secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs (keep results/run_all2.log but not ad-hoc logs)
+*.log
+!experiments/fibo_phase2/results/run_all2.log
+
+# Temporary
+*.tmp
+*.temp
