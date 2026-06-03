@@ -26,7 +26,7 @@
 
 ### 슬라이스별 승자 (judge_score 기준)
 
-![Slice winners: Phase 1 vs Phase 2](experiments/results_compare/compare_slice_winners.png)
+![Slice winners: Phase 1 vs Phase 2](../experiments/results_compare/compare_slice_winners.png)
 
 | Slice | 질문 유형 | P1 승자 | P1 score | P2 승자 | P2 score | 분석 |
 |-------|---------|:-------:|:--------:|:-------:|:--------:|------|
@@ -51,7 +51,7 @@
 
 ### 4-arm 온톨로지 규모 효과
 
-![Graph arm performance: Phase 1 vs Phase 2](experiments/results_compare/compare_graph_arms.png)
+![Graph arm performance: Phase 1 vs Phase 2](../experiments/results_compare/compare_graph_arms.png)
 
 - **Phase 1**: 온톨로지 규모 간 차이 통계적으로 유의미하지 않음 (hybrid 0.108~0.125)
 - **Phase 2**: TextChunk + keyword 검색 도입 후 graph-only가 3~5× 개선 — 하지만 온톨로지 규모 간 차이는 여전히 작음
@@ -152,7 +152,7 @@ case_id 기반 조회라 쿼리 키워드와 무관하게 노드를 가져오는
 
 ### Phase 1 vs Phase 2 judge_score 비교 히트맵
 
-![Judge score heatmap comparison](experiments/results_compare/compare_judge_heatmaps.png)
+![Judge score heatmap comparison](../experiments/results_compare/compare_judge_heatmaps.png)
 
 왼쪽이 Phase 1 (10케이스/슬라이스, case_id 검색), 오른쪽이 Phase 2 (30케이스/슬라이스, keyword+TextChunk).
 P2 셀은 `P2값 + Δ` 표시. 전반적으로 graph arm이 붉게 변하고(개선), hybrid의 S5 우위는 축소됨.
